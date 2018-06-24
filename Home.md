@@ -9,3 +9,4 @@ Taming skill affect:
 * At skill level 8.0 you can use any food (including vegetables) to tame wolves and ocelots instead of bones and fish.
 * At skill level 3.0 you can tame an ocelot in any state of running.
 * At skill level 10.0 you can calm down angry wolf by interacting with him using any food or bone.
+* At skill level 3.0 you have a chance to breed animals without spending food on them. 
