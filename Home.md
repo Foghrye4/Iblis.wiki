@@ -50,16 +50,6 @@ Raised each time item with mechanism (bow, crossbow, clock, shotgun) is crafted.
 Affect amount of HP healed with medkit.
 ## Digging ##
 Affect digging speed with proper tool.
-## Taming ##
-Taming skill raised every successful or failed tame attempt or from guide books like any other skill. Note, that vanilla mechanic of horse taming is changed. You obligated to spend food to mount horse or mule. Also if you will dismounted from wild horse you will receive damage of 1/2 heart.
-Taming skill affect:
-* Chance to tame any animal. At taming skill equal to 0 chance to tame animal is 1/10 from vanilla value and equal to vanilla at skill 0.9. At skill higher than 1.0 chance to tame animal is higher than vanilla chance.
-* Bonus value of "temper" added to horses with food.
-* At skill level 8.0 you can use any food (including vegetables) to tame wolves and ocelots instead of bones and fish.
-* At skill level 3.0 you can tame an ocelot in any state of running.
-* At skill level 10.0 you can calm down angry wolf by interacting with him using any food or bone.
-* At skill level 3.0 you have a chance to breed animals without spending food on them. 
-Each skill require special condition to be raised. Each point of skill raise parent skill at 1/4 of point and wisdom at 1/16 of point. Effective skill value is a sum of skill value itself + parent skill + wisdom + intelligence. Wherefore experienced armourer is able to effectively use sword and vice-versa.
 ## Running ##
 Multiply speed with a factor x(1.0 + value). To control sprinting speed press "forward" and then click shortly "sprint" button. You will start running slightly faster (with vanilla sprint speed). After that you may press and hold "sprint" button and you will quickly speed up. A more distance you made while sprinting, a more skill will be raised.
 ## Jumping ##
@@ -75,18 +65,16 @@ With Iblis mod launched, every attack with projectile entities (such as arrows) 
 Check **Skills** -> **Taming** for info.
 ## Player zombie ##
 Whenever player dies instead of dropping items it spawns zombie with player equipment. Killing this zombie release all experience levels (including whose whom was spent on characteristics) in XP orbs.
-## Mechanic ##
-Iblis mod add a new villager profession to Minecraft.
-Mechanic will buy steel ingots and sell shotgun shots. It's an only way to obtain shotgun shots in survival without help of other mods.
-## Mod seek range ##
-If player is visible to mob, mob can spot player at any distance.
 
 # Items #
 ## Books##
 Guide and Adventurer diary.
 Adventurer diary is item, which could be used by players to exchange wisdom and to save skills beyond a point of death. Each time diary is crafted it store skills gained by player and with penalty of 30% player could restore his skills after death.
 Guide books is a source of knowledge obtained via loot chests in dungeons.
- 
+
+## Steel ##
+To obtain steel craft "Iron and Coal" block, ignite it and after it transformed into slag block - destroy it.
+
 ## Throwable weapons ##
 Throwing skill directly affects distance and damage of throwable weapons. 
 ### Boulder ###
