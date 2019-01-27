@@ -61,8 +61,6 @@ Reduce damage from falling by its own value. Trained when player fell from heigh
 ## Headshots ##
 With Iblis mod launched, every attack with projectile entities (such as arrows) or with shotgun directed to monster head will raise out-coming damage ten times.
 [Headshot test](https://www.youtube.com/watch?v=0gQ1H6R0UWw)
-## Taming ##
-Check **Skills** -> **Taming** for info.
 ## Player zombie ##
 Whenever player dies instead of dropping items it spawns zombie with player equipment. Killing this zombie release all experience levels (including whose whom was spent on characteristics) in XP orbs.
 
