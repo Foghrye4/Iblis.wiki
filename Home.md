@@ -67,13 +67,13 @@ Check **Skills** -> **Taming** for info.
 Whenever player dies instead of dropping items it spawns zombie with player equipment. Killing this zombie release all experience levels (including whose whom was spent on characteristics) in XP orbs.
 
 # Items #
-## Books##
+## Books ##
 Guide and Adventurer diary.
 Adventurer diary is item, which could be used by players to exchange wisdom and to save skills beyond a point of death. Each time diary is crafted it store skills gained by player and with penalty of 30% player could restore his skills after death.
 Guide books is a source of knowledge obtained via loot chests in dungeons.
 
 ## Steel ##
-To obtain steel craft "Iron and Coal" block, ignite it and after it transformed into slag block - destroy it.
+To obtain steel craft "Iron and Coal" or "Iron ore and Coal" block, ignite it and after it transformed into slag block - destroy it.
 
 ## Throwable weapons ##
 Throwing skill directly affects distance and damage of throwable weapons. 
